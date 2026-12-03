@@ -2,19 +2,19 @@
   "feeds": {
     "bd": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.578630Z",
+      "last_run_ts": "2026-12-03T01:44:53.016322Z",
       "last_file": "bd.json",
-      "added_last_run": 10
+      "added_last_run": 6
     },
     "gelderlander": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.608528Z",
+      "last_run_ts": "2026-12-03T01:44:53.053492Z",
       "last_file": "gelderlander.json",
-      "added_last_run": 11
+      "added_last_run": 9
     },
     "limburger_economie": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.579304Z",
+      "last_run_ts": "2026-12-03T01:44:53.017127Z",
       "last_file": "limburger_economie.json",
       "added_last_run": 0
     },
@@ -26,39 +26,39 @@
     },
     "politie": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.670017Z",
+      "last_run_ts": "2026-12-03T01:44:53.128858Z",
       "last_file": "politie.json",
-      "added_last_run": 18
+      "added_last_run": 12
     },
     "security_nl_articles": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.607169Z",
+      "last_run_ts": "2026-12-03T01:44:53.051671Z",
       "last_file": "security_nl_articles.json",
       "added_last_run": 0
     },
     "nos_articles": {
-      "last_published_ts": "2026-12-01T07:45:08Z",
-      "last_run_ts": "2026-12-01T20:34:32.608174Z",
+      "last_published_ts": "2026-12-02T16:54:31Z",
+      "last_run_ts": "2026-12-03T01:44:53.053046Z",
       "last_file": "nos_articles.json",
       "added_last_run": 5
     },
     "l1": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.672602Z",
+      "last_run_ts": "2026-12-03T01:44:53.132037Z",
       "last_file": "l1.json",
-      "added_last_run": 30
+      "added_last_run": 12
     },
     "omroep_west": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.579154Z",
+      "last_run_ts": "2026-12-03T01:44:53.016933Z",
       "last_file": "omroep_west.json",
       "added_last_run": 4
     },
     "rtv_noord": {
       "last_published_ts": "1970-01-01T00:00:00Z",
-      "last_run_ts": "2026-12-01T20:34:32.673319Z",
+      "last_run_ts": "2026-12-03T01:44:53.132820Z",
       "last_file": "rtv_noord.json",
-      "added_last_run": 18
+      "added_last_run": 21
     }
   }
 }
