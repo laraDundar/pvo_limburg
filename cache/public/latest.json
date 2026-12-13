@@ -493855,11 +493855,16 @@
     "canonical_url":"https:\/\/www.omroepwest.nl\/economie\/5181584\/deze-week-failliet-bekend-loodgietersbedrijf-hoopt-op-doorstart-na-faillissement",
     "published_ts":null,
     "source_type":"rss",
-    "cluster_size":1,
-    "is_clustered":false,
-    "sources":null,
-    "all_urls":null,
-    "combined_summary":null,
+    "cluster_size":2,
+    "is_clustered":true,
+    "sources":[
+      "Omroep West - Economie"
+    ],
+    "all_urls":[
+      "https:\/\/www.omroepwest.nl\/economie\/5181584\/deze-week-failliet-bekend-loodgietersbedrijf-hoopt-op-doorstart-na-faillissement",
+      "https:\/\/www.omroepwest.nl\/economie\/5181584\/deze-week-failliet-ijssalon-vernoemd-naar-beroemde-komieken-failliet"
+    ],
+    "combined_summary":"Deze week gingen er meerdere bedrijven failliet, waaronder een ijssalon die vernoemd was naar Laurel en Hardy. Daarnaast ging er een installatiebedrijf op de fles. Dit bedrijf had een aantal bekende klanten.",
     "clean":"regio deze week gingen er meerdere bedrijven failliet waaronder een ijssalon die vernoemd was naar laurel en hardy daarnaast ging er een installatiebedrijf op de fles dit bedrijf had een aantal bekende klanten het in rijswijk gevestigde installatietechniek haaglanden is deze week door de rechtbank failliet verklaard het bedrijf verzorgt loodgieterswerkzaamheden installeert cv ketels en zorgt voor een goede ventilatie het bedrijf richt zich niet alleen op particulieren maar ook op bedrijven de website van de failliete onderneming is nog in de lucht en daarop prijken bekende klanten als staedion vestia en florence ondanks de bekende klanten is het bedrijf deze week toch failliet gegaan het bedrijf is onderdeel van een grotere groep legt de curator uit hoe installatietechniek haaglanden in elkaar zit deze bv is failliet gegaan zij verrichten loodgieterswerkzaamheden uit de gegevens van de kamer van koophandel blijkt dat de eigenaren diverse andere bedrijven hebben waarvan sommigen ook zijn gevestigd op dezelfde locatie in de plaspoelpolder in rijswijk het verklaart ook waarom er ondanks het uitgebreide klantenbestand volgens de officiële gegevens geen werknemers bij installatietechniek haaglanden in dienst waren een van de bedrijven van de eigenaren is namelijk een bedrijf gespecialiseerd in personeelsdiensten volgens de kvk leveren zij uitsluitend personeel aan bedrijven die aan deze onderneming zijn verbonden hoe het kan dat het rijswijkse bedrijf failliet is gegaan kan de curator zo kort na het faillissement nog niet zeggen het onderzoek naar de oorzaak loopt nog zegt hij in een reactie ook zegt hij dat dit onderzoek niet zijn eerste prioriteit is ik ben nu vooral bezig om te kijken of er een doorstart mogelijk is de curator is dus op zoek naar partijen die het installatiebedrijf voort willen zetten ik heb goede hoop zegt hij optimistisch het is een goed en bekend bedrijf en heeft een goede naam ik verwacht dan ook genoeg interesse wanneer duidelijk wordt of het bedrijf inderdaad een doorstart kan maken dat is nog niet bekend naast het installatiebedrijf is ook stan en ollie oosterheem failliet verklaard de lunchroom en ijssalon in het gelijknamige winkelcentrum van zoetermeer heeft het niet gered stan en ollie was een bekende naam in de wijk sinds 2019 konden bezoekers van het winkelcentrum bij stan en ollie terecht voor een kopje koffie met gebak een lunch of alleen een ijsje de lunchroom is vernoemd naar de komieken stan laurel en oliver hardy in 2018 kwam er een film uit met dezelfde naam als de lunchroom en het portret van de bekende komieken prijkt in het logo van de winkel het bedrijf lijkt al enkele maanden voor het faillissement te zijn gesloten terwijl op het instagram profiel van de ijssalon al sinds 2024 niet meer werd gepost de voorzitter van de winkeliersvereniging liet destijds aan indebuurt zoetermeer weten dat de eigenaar zonder aankondiging was vertrokken hoe het kan dat er nu pas een faillissement is aangevraagd is niet bekend de curator wilde alleen bevestigen dat het bedrijf failliet is gegaan maar niet inhoudelijk ingaan op het faillissement van de winkel",
     "tokens":[
       "regio",
