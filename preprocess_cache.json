@@ -103410,5 +103410,124 @@
       }
     ],
     "all_sectors_in_article": []
+  },
+  "f1aee94bb4dd01875acb90beddf6b9a2": {
+    "feed": "Politie.nl",
+    "title": "Politie doet aanhouding na schietincident met gasdrukpistool",
+    "url": "https://www.politie.nl/nieuws/2026/december/27/01-politie-doet-aanhouding-na-schietincident-met-gasdrukpistool.html",
+    "published": "Sun, 27 Dec 2026 10:30:00 GMT",
+    "summary": "In de nacht van zaterdag 26 op zondag 27 december is een 37-jarige man uit Wildervank aangehouden voor betrokkenheid bij een schietincident. Bij het incident raakte niemand gewond.",
+    "full_text": "Rond 01:00 uur ontving de politie een melding van een schietincident in een gelegenheid aan het Museumplein in Veendam. Ter plaatse bleek dat er met een mogelijk vuurwapen was geschoten in de zaak. Er werd een huls van een alarmpistool aangetroffen. De verdachte kon in de nabije omgeving worden aangehouden op basis van getuigenverklaringen. Tevens werd een gasluchtdrukpistool aangetroffen. De politie heeft de zaak verder in onderzoek.",
+    "scraped_at": "2026-12-27T09:55:40.944519Z",
+    "id": "41c6d69b37b0d69e73d7e4e35be9d0810daf230ccb85a078b24d4a89f87ed93d",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/27/01-politie-doet-aanhouding-na-schietincident-met-gasdrukpistool.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Rond 01:00 uur ontving de politie een melding van een schietincident in een gelegenheid aan het Museumplein in Veendam. Ter plaatse bleek dat er met een mogelijk vuurwapen was geschoten in de zaak. Er werd een huls van een alarmpistool aangetroffen. De verdachte kon in de nabije omgeving worden aangehouden op basis van getuigenverklaringen. Tevens werd een gasluchtdrukpistool aangetroffen. De politie heeft de zaak verder in onderzoek.",
+    "locations": [
+      "Veendam"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Veendam",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "6b079ad48b911766fab01abd72552719": {
+    "feed": "L1 Nieuws",
+    "title": "Automobilist (35) uit Geleen overleden bij eenzijdig ongeval in Sittard",
+    "url": "https://www.l1.nl/112/3293784/automobilist-35-uit-geleen-overleden-bij-eenzijdig-ongeval-in-sittard",
+    "published": "Sun, 27 Dec 2026 05:56:26 GMT",
+    "summary": "Een automobilist is in de nacht van zaterdag op zondag overleden nadat hij met zijn voertuig van de weg raakte. Dat gebeurde rond 2:30 uur op de Bergerweg in Sittard.",
+    "full_text": "Een automobilist is in de nacht van zaterdag op zondag overleden nadat hij met zijn voertuig van de weg raakte. Dat gebeurde rond 2:30 uur op de Bergerweg in Sittard. Het slachtoffer is een 35-jarige man uit Geleen, zo bevestigt de politie. Naast de man zaten er geen andere mensen in het voertuig. De politie onderzoekt het ongeval en kan op dit moment nog geen verdere mededelingen doen.",
+    "scraped_at": "2026-12-27T09:55:42.858595Z",
+    "id": "5b4cea9b4a2fdcf7ece7ecb5b1818dac890ed345e6d355e9a4afb75c834c29a1",
+    "canonical_url": "https://www.l1.nl/112/3293784/automobilist-35-uit-geleen-overleden-bij-eenzijdig-ongeval-in-sittard",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een automobilist is in de nacht van zaterdag op zondag overleden nadat hij met zijn voertuig van de weg raakte. Dat gebeurde rond 2:30 uur op de Bergerweg in Sittard. Het slachtoffer is een 35-jarige man uit Geleen, zo bevestigt de politie. Naast de man zaten er geen andere mensen in het voertuig. De politie onderzoekt het ongeval en kan op dit moment nog geen verdere mededelingen doen.",
+    "locations": [
+      "Sittard"
+    ],
+    "country": "DE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Sittard",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": []
+  },
+  "33895dcf0f6823710b9fecc697f60d52": {
+    "feed": "RTV Noord",
+    "title": "112-nieuws zaterdag 26 december: Vrachtwagen op de kop in de sloot • Ter Apeler aangehouden na steekpartij",
+    "url": "https://www.rtvnoord.nl/112/1461948/112-nieuws-zaterdag-26-december-vrachtwagen-op-de-kop-in-de-sloot-ter-apeler-aangehouden-na-steekpartij",
+    "published": "Sat, 26 Dec 2026 22:16:16 GMT",
+    "summary": "In dit 112-blog houden we je deze tweede kerstdag op de hoogte van het laatste 112-nieuws. Je vindt hier een overzicht van ongelukken, branden, storingen en misdrijven.",
+    "full_text": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons via redactie@rtvnoord.nl of app naar 050-3199999. Op de Voorwerkweg bij Zijldijk is zaterdagavond een vrachtwagen-met-aanhanger geladen met bieten van de weg geraakt. De combinatie kwam vervolgens op de kop in de sloot terecht. Hoe de chauffeur van de bietenwagen het ervan af heeft gebracht is niet bekend. De politie doet onderzoek hoe de truck van de (rechte) weg heeft kunnen raken. Een automobilist heeft zaterdagmiddag voor een ravage gezorgd op de parkeerplaats van een supermarkt aan de Rijksweg in Stad. Daarbij raakten zeker vijf auto's beschadigd. Wat zich precies heeft afgespeeld is nog niet duidelijk. De politie doet onderzoek. Meerdere personen werden gecontroleerd op verwondingen, maar niemand hoefde mee naar het ziekenhuis. Bij een steekincident in Emmen is een 46-jarige man uit Emmen gewond geraakt. De vermoedelijke dader, een 46-jarige man uit Ter Apel, is aangehouden. Het incident gebeurde rond 07.45 uur in een woning aan de Nijkampenweg, waar het slachtoffer eerste hulp kreeg van politieagenten. Ondanks een steekwond hoefde het slachtoffer niet mee naar het ziekenhuis. De verdachte werd een klein uur later aan de Valtherzandweg in Emmen aangehouden. De man zit nog vast. Wat zich precies in het huis heeft afgespeeld, moet uit onderzoek duidelijk worden. De politie is vanuit het centrum van Groningen op zoek naar een 20-jarige vrouw uit Stad. Ze heeft donkerbruin haar tot aan haar schouders, is ongeveer 1.60 meter lang en draagt mogelijk een zwarte jurk met glitters en daaroverheen een zwarte jas. Ze is voor het laatst gezien op een witte damesfiets met grijs stuur van het merk Giant. Op de Oosterweg in Haren is vrijdag rond middernacht een scooterrijder gewond geraakt nadat hij tegen een paal reed en ten val kwam. Hierbij waren geen andere weggebruikers betrokken. Nadat de bestuurder ten val kwam, schoot de scooter door. Die kwam een paar meter verderop tegen een boom tot stilstand. Nadat het slachtoffer in een ambulance werd gecontroleerd op verwondingen, is hij naar het ziekenhuis overgebracht. Waardoor hij de macht over het stuur verloor, wordt nog uitgezocht.",
+    "scraped_at": "2026-12-27T09:56:36.934251Z",
+    "id": "dc7c402fcead065a7daa98fb026c48f1c106308d1a16e4606da40de6626372bf",
+    "canonical_url": "https://www.rtvnoord.nl/112/1461948/112-nieuws-zaterdag-26-december-vrachtwagen-op-de-kop-in-de-sloot-ter-apeler-aangehouden-na-steekpartij",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons via redactie@rtvnoord.nl of app naar 050-3199999. Op de Voorwerkweg bij Zijldijk is zaterdagavond een vrachtwagen-met-aanhanger geladen met bieten van de weg geraakt. De combinatie kwam vervolgens op de kop in de sloot terecht. Hoe de chauffeur van de bietenwagen het ervan af heeft gebracht is niet bekend. De politie doet onderzoek hoe de truck van de (rechte) weg heeft kunnen raken. Een automobilist heeft zaterdagmiddag voor een ravage gezorgd op de parkeerplaats van een supermarkt aan de Rijksweg in Stad. Daarbij raakten zeker vijf auto's beschadigd. Wat zich precies heeft afgespeeld is nog niet duidelijk. De politie doet onderzoek. Meerdere personen werden gecontroleerd op verwondingen, maar niemand hoefde mee naar het ziekenhuis. Bij een steekincident in Emmen is een 46-jarige man uit Emmen gewond geraakt. De vermoedelijke dader, een 46-jarige man uit Ter Apel, is aangehouden. Het incident gebeurde rond 07.45 uur in een woning aan de Nijkampenweg, waar het slachtoffer eerste hulp kreeg van politieagenten. Ondanks een steekwond hoefde het slachtoffer niet mee naar het ziekenhuis. De verdachte werd een klein uur later aan de Valtherzandweg in Emmen aangehouden. De man zit nog vast. Wat zich precies in het huis heeft afgespeeld, moet uit onderzoek duidelijk worden. De politie is vanuit het centrum van Groningen op zoek naar een 20-jarige vrouw uit Stad. Ze heeft donkerbruin haar tot aan haar schouders, is ongeveer 1.60 meter lang en draagt mogelijk een zwarte jurk met glitters en daaroverheen een zwarte jas. Ze is voor het laatst gezien op een witte damesfiets met grijs stuur van het merk Giant. Op de Oosterweg in Haren is vrijdag rond middernacht een scooterrijder gewond geraakt nadat hij tegen een paal reed en ten val kwam. Hierbij waren geen andere weggebruikers betrokken. Nadat de bestuurder ten val kwam, schoot de scooter door. Die kwam een paar meter verderop tegen een boom tot stilstand. Nadat het slachtoffer in een ambulance werd gecontroleerd op verwondingen, is hij naar het ziekenhuis overgebracht. Waardoor hij de macht over het stuur verloor, wordt nog uitgezocht.",
+    "locations": [
+      "Ter Apel"
+    ],
+    "country": "DE",
+    "country_score": 0.6,
+    "country_evidence": [
+      [
+        "Zijldijk",
+        "NL"
+      ],
+      [
+        "Emmen",
+        "DE"
+      ],
+      [
+        "Ter Apel",
+        "NL"
+      ],
+      [
+        "Groningen",
+        "DE"
+      ],
+      [
+        "Haren",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6304615852497031,
+    "sme_probability": 0.6304615852497031,
+    "sector_info": {
+      "sector_code": "49-53",
+      "sector_name": "Transportation and storage"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "49-53"
+    ]
   }
 }
