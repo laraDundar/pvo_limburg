@@ -104383,5 +104383,551 @@
     "all_sectors_in_article": [
       "86"
     ]
+  },
+  "ee7242f254bf2f52d14f4a8a0fd415fc": {
+    "feed": "NOS.nl (Economie)",
+    "title": "Cyber Security Centrum: systemen banken uitgezet omdat binnendringen zou kunnen lukken",
+    "url": "https://nos.nl/l/2645892",
+    "published": "Wed, 30 Dec 2026 17:33:30 +0100",
+    "summary": "<p>De aanvallen op verschillende Nederlandse banken de afgelopen dagen zijn volgens het Nationaal Cyber Security Centrum (NCSC) over het algemeen 'verkennend van aard'. Aanvallers zijn dus aan het kijken of ze kunnen binnendringen en wat er te halen valt.</p>\n        <p>\"In veel gevallen zijn de aanvallen niet succesvol\", aldus het NCSC. \"Dit heeft mede te maken met het feit dat organisaties in de financiële sector de basisbeveiliging goed op orde hebben.\"</p>\n        <p>De banken Ayvens, NIBC en BNG constateerden dat er aanvalspogingen werden gedaan, zegt Corine Schipper-Derkse, plaatsvervangend directeur van het NCSC. \"Die pogingen waren van zo'n aard dat als ze de systemen lopend zouden houden, aanvallers wellicht wel binnen zouden kunnen dringen. En ze zouden kunnen slagen in hun pogingen om verder binnen te komen dan ze al waren.\"</p>\n        <h2>Toegang geblokkeerd</h2>\n        <p>Veruit de meeste aanvallen zijn gestopt voordat de aanvallers daadwerkelijk toegang kregen tot systemen of gevoelige informatie. \"Bij meerdere organisaties is het wel gelukt om succesvol te authenticeren of accounts aan te maken, maar werd verdere toegang vervolgens geblokkeerd.\"</p>\n        <p>Het onderzoek loopt nog, daarom kan het NCSC nog niet zeggen dat aanvallers niet verder zijn binnengedrongen.</p>\n        <p>Het NCSC zegt een toename te zien van verdachte activiteit in de financiële sector. En dit past binnen een ontwikkeling in het algemeen: \"Het aantal cyberaanvallen in Nederland stijgt. Hackers maken hierbij steeds vaker gebruik van kunstmatige intelligentie.\"</p>\n        <h2>AI-tool Artex</h2>\n        <p>Aanvallers gebruiken volgens het NCSC AI-programma's zoals Artex. Dat is een tool die zowel door organisaties gebruikt wordt om hun eigen beveiliging te testen, als door hackers om ergens binnen te komen. Het is ontwikkeld in China door een cyberveiligheidsonderzoeker.</p>\n        <p>Met behulp van Artex proberen aanvallers nieuwe klantenaccounts te registreren en systemen te verkennen.</p>\n        <p>Ook wordt er gebruik gemaakt van zogeheten <em>password spraying</em>. Daarbij probeert een kwaadwillende met één of enkele veelvoorkomende wachtwoorden toegang te krijgen tot een groot aantal accounts.</p>\n        <h2>Weer overboeken</h2>\n        <p>Bij spaarbank Ayvens kunnen klanten via de site inmiddels weer geld overboeken. Via de app kan dat nog niet. Bij NIBC kunnen mensen niet bij hun rekening. En bij BNG kunnen klanten in ieder geval tot en met morgen geen nieuwe betalingen invoeren. Vooral gemeenten maken gebruik van BNG. Ze keren bijvoorbeeld leefgeld uit aan daklozen via BNG.</p>",
+    "full_text": "NOS Nieuws • gisteren, 17:33 • Aangepast gisteren, 19:43 De aanvallen op verschillende Nederlandse banken de afgelopen dagen zijn volgens het Nationaal Cyber Security Centrum (NCSC) over het algemeen 'verkennend van aard'. Aanvallers zijn dus aan het kijken of ze kunnen binnendringen en wat er te halen valt. \"In veel gevallen zijn de aanvallen niet succesvol\", aldus het NCSC. \"Dit heeft mede te maken met het feit dat organisaties in de financiële sector de basisbeveiliging goed op orde hebben.\" De banken Ayvens, NIBC en BNG constateerden dat er aanvalspogingen werden gedaan, zegt Corine Schipper-Derkse, plaatsvervangend directeur van het NCSC. \"Die pogingen waren van zo'n aard dat als ze de systemen lopend zouden houden, aanvallers wellicht wel binnen zouden kunnen dringen. En ze zouden kunnen slagen in hun pogingen om verder binnen te komen dan ze al waren.\" Toegang geblokkeerd Veruit de meeste aanvallen zijn gestopt voordat de aanvallers daadwerkelijk toegang kregen tot systemen of gevoelige informatie. \"Bij meerdere organisaties is het wel gelukt om succesvol te authenticeren of accounts aan te maken, maar werd verdere toegang vervolgens geblokkeerd.\" Het onderzoek loopt nog, daarom kan het NCSC nog niet zeggen dat aanvallers niet verder zijn binnengedrongen. Het NCSC zegt een toename te zien van verdachte activiteit in de financiële sector. En dit past binnen een ontwikkeling in het algemeen: \"Het aantal cyberaanvallen in Nederland stijgt. Hackers maken hierbij steeds vaker gebruik van kunstmatige intelligentie.\" AI-tool Artex Aanvallers gebruiken volgens het NCSC AI-programma's zoals Artex. Dat is een tool die zowel door organisaties gebruikt wordt om hun eigen beveiliging te testen, als door hackers om ergens binnen te komen. Het is ontwikkeld in China door een cyberveiligheidsonderzoeker. Met behulp van Artex proberen aanvallers nieuwe klantenaccounts te registreren en systemen te verkennen. Ook wordt er gebruik gemaakt van zogeheten password spraying . Daarbij probeert een kwaadwillende met één of enkele veelvoorkomende wachtwoorden toegang te krijgen tot een groot aantal accounts. Weer overboeken Bij spaarbank Ayvens kunnen klanten via de site inmiddels weer geld overboeken. Via de app kan dat nog niet. Bij NIBC kunnen mensen niet bij hun rekening. En bij BNG kunnen klanten in ieder geval tot en met morgen geen nieuwe betalingen invoeren. Vooral gemeenten maken gebruik van BNG. Ze keren bijvoorbeeld leefgeld uit aan daklozen via BNG.",
+    "scraped_at": "2026-12-31T10:16:06.003976Z",
+    "id": "89804b5c9e8747b731d46e83eb938fb8d995ba2e2212df08311138c4c4c497ba",
+    "canonical_url": "https://nos.nl/l/2645892",
+    "published_ts": "2026-12-30T16:33:30Z",
+    "source_type": "rss",
+    "clean_geo": "NOS Nieuws • gisteren, 17:33 • Aangepast gisteren, 19:43 De aanvallen op verschillende Nederlandse banken de afgelopen dagen zijn volgens het Nationaal Cyber Security Centrum (NCSC) over het algemeen 'verkennend van aard'. Aanvallers zijn dus aan het kijken of ze kunnen binnendringen en wat er te halen valt. \"In veel gevallen zijn de aanvallen niet succesvol\", aldus het NCSC. \"Dit heeft mede te maken met het feit dat organisaties in de financiële sector de basisbeveiliging goed op orde hebben.\" De banken Ayvens, NIBC en BNG constateerden dat er aanvalspogingen werden gedaan, zegt Corine Schipper-Derkse, plaatsvervangend directeur van het NCSC. \"Die pogingen waren van zo'n aard dat als ze de systemen lopend zouden houden, aanvallers wellicht wel binnen zouden kunnen dringen. En ze zouden kunnen slagen in hun pogingen om verder binnen te komen dan ze al waren.\" Toegang geblokkeerd Veruit de meeste aanvallen zijn gestopt voordat de aanvallers daadwerkelijk toegang kregen tot systemen of gevoelige informatie. \"Bij meerdere organisaties is het wel gelukt om succesvol te authenticeren of accounts aan te maken, maar werd verdere toegang vervolgens geblokkeerd.\" Het onderzoek loopt nog, daarom kan het NCSC nog niet zeggen dat aanvallers niet verder zijn binnengedrongen. Het NCSC zegt een toename te zien van verdachte activiteit in de financiële sector. En dit past binnen een ontwikkeling in het algemeen: \"Het aantal cyberaanvallen in Nederland stijgt. Hackers maken hierbij steeds vaker gebruik van kunstmatige intelligentie.\" AI-tool Artex Aanvallers gebruiken volgens het NCSC AI-programma's zoals Artex. Dat is een tool die zowel door organisaties gebruikt wordt om hun eigen beveiliging te testen, als door hackers om ergens binnen te komen. Het is ontwikkeld in China door een cyberveiligheidsonderzoeker. Met behulp van Artex proberen aanvallers nieuwe klantenaccounts te registreren en systemen te verkennen. Ook wordt er gebruik gemaakt van zogeheten password spraying . Daarbij probeert een kwaadwillende met één of enkele veelvoorkomende wachtwoorden toegang te krijgen tot een groot aantal accounts. Weer overboeken Bij spaarbank Ayvens kunnen klanten via de site inmiddels weer geld overboeken. Via de app kan dat nog niet. Bij NIBC kunnen mensen niet bij hun rekening. En bij BNG kunnen klanten in ieder geval tot en met morgen geen nieuwe betalingen invoeren. Vooral gemeenten maken gebruik van BNG. Ze keren bijvoorbeeld leefgeld uit aan daklozen via BNG.",
+    "locations": [
+      "Nederland"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Nederland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6304615852497031,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "NOS",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Nationaal Cyber Security Centrum",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "NCSC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "NCSC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "NIBC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "BNG",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Corine Schipper-Derkse",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "NCSC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "NCSC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "NCSC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "d55dfc65958649197c624b690ed94b48": {
+    "feed": "Politie.nl",
+    "title": "Nepagent komt aan de deur in Warmenhuizen",
+    "url": "https://www.politie.nl/nieuws/2026/december/30/04-nepagent-komt-aan-de-deur-in-warmenhuizen.html",
+    "published": "Wed, 30 Dec 2026 22:00:00 GMT",
+    "summary": "Een vrouw uit Warmenhuizen werd op donderdag 31 december rond 22.00 uur gebeld door iemand die zich voordeed als rechercheur. Later die nacht hield de politie twee verdachten aan op verdenking van poging tot oplichting.",
+    "full_text": "Een nepagent kwam bij haar aan de deur. De bewoner hield de deur dicht, ook na aandringen van de negagent. Daarna deed de bewoner melding bij ons. Wij gingen op zoek, konden de verdachten achterhalen en aanhouden. De aangehouden verdachten zijn een 19-jarige inwoner van Almere en een 21-jarige inwoner van Amsterdam. Hoe herken je een nepagent? Vertrouwt u het niet? Wees dan gewaarschuwd en volg de volgende stappen: Bekijk het uniform. Echte agenten dragen altijd een compleet uniform, vaak met wapenuitrusting. Let op: nepagenten zeggen vaak dat ze  'in burger' of van de recherche zijn. Laat u daardoor niet misleiden. Vraag om legitimatie. Realiseer u dat nepagenten een valse legitimatie kunnen hebben gemaakt waarmee ze zich voordoen als agent. Een echte politieagent kan zich altijd legitimeren met een geldig politielegitimatiebewijs. Dat is een kaart met daarop de naam, het personeelsnummer en een pasfoto. Dit bewijs is een kaart gemaakt van kunststof, net zoals het rijbewijs. Ook heeft het politielegitimatiebewijs meerdere zichtbare en onzichtbare echtheidskenmerken, zodat deze minder eenvoudig te vervalsen is. Bekijk hier een voorbeeld. Een politiemedewerker in ‘burgerkleding’ moet altijd uit eigen beweging het politielegitimatiebewijs laten zien. Check het politiebezoek via 112. Onze collega’s van de meldkamer die u aan de telefoon krijgt, kunnen het politiebezoek voor u controleren. Bekijk meer informatie over nepagenten",
+    "scraped_at": "2026-12-31T10:18:51.219128Z",
+    "id": "1fd4c6bc49c946c465a7b36ec5c969598a52c835d68f70d47df85df81fb077ca",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/30/04-nepagent-komt-aan-de-deur-in-warmenhuizen.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een nepagent kwam bij haar aan de deur. De bewoner hield de deur dicht, ook na aandringen van de negagent. Daarna deed de bewoner melding bij ons. Wij gingen op zoek, konden de verdachten achterhalen en aanhouden. De aangehouden verdachten zijn een 19-jarige inwoner van Almere en een 21-jarige inwoner van Amsterdam. Hoe herken je een nepagent? Vertrouwt u het niet? Wees dan gewaarschuwd en volg de volgende stappen: Bekijk het uniform. Echte agenten dragen altijd een compleet uniform, vaak met wapenuitrusting. Let op: nepagenten zeggen vaak dat ze  'in burger' of van de recherche zijn. Laat u daardoor niet misleiden. Vraag om legitimatie. Realiseer u dat nepagenten een valse legitimatie kunnen hebben gemaakt waarmee ze zich voordoen als agent. Een echte politieagent kan zich altijd legitimeren met een geldig politielegitimatiebewijs. Dat is een kaart met daarop de naam, het personeelsnummer en een pasfoto. Dit bewijs is een kaart gemaakt van kunststof, net zoals het rijbewijs. Ook heeft het politielegitimatiebewijs meerdere zichtbare en onzichtbare echtheidskenmerken, zodat deze minder eenvoudig te vervalsen is. Bekijk hier een voorbeeld. Een politiemedewerker in ‘burgerkleding’ moet altijd uit eigen beweging het politielegitimatiebewijs laten zien. Check het politiebezoek via 112. Onze collega’s van de meldkamer die u aan de telefoon krijgt, kunnen het politiebezoek voor u controleren. Bekijk meer informatie over nepagenten",
+    "locations": [
+      "Amsterdam"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Amsterdam",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615852497031,
+    "sector_info": {
+      "sector_code": "56.3",
+      "sector_name": "Beverage serving activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Bekijk",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "meldkamer",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "56.3"
+    ]
+  },
+  "754a7685de7430ca873bb34b6712fd7e": {
+    "feed": "Politie.nl",
+    "title": "Voortvluchtige verdachte Hugo R. aangehouden in Guyana",
+    "url": "https://www.politie.nl/nieuws/2026/december/30/06-voortvluchtige-verdachte-hugo-r.-aangehouden-in-guyana.html",
+    "published": "Wed, 30 Dec 2026 20:23:00 GMT",
+    "summary": "Na een nieuw mediaoffensief in het onderzoek naar de dood van Sherwin Peterhof is dinsdag 29 december de voortvluchtige Hugo R. aangehouden. Hij wordt verdacht van betrokkenheid bij de gewelddadige dood van Sherwin Peterhof. Dankzij nauwe internationale samenwerking kon de 48-jarige Rotterdammer worden aangehouden in Georgetown, de hoofdstad van Guyana.",
+    "full_text": "Maandag 7 december vroeg de politie opnieuw aandacht voor de zoektocht naar de nog voortvluchtige verdachte in het onderzoek naar de dood van Sherwin Peterhof. Onder meer in Opsporing Verzocht werd het publiek gevraagd uit te kijken naar Hugo R. Hij was na de dood van Sherwin naar Frans-Guyana gevlucht. Naar aanleiding van diverse tips kreeg de politie zicht op zijn mogelijke verblijfplaats. Na intensieve internationale samenwerking kon hij uiteindelijk op dinsdag 29 december in Guyana worden aangehouden. De Nederlandse Nationale politie wil iedereen bedanken voor de informatie en werkzaamheden die hebben geleid tot de aanhouding van Hugo R. Het tipgeld zal worden uitgekeerd aan de rechthebbende. De 41-jarige Sherwin is door geweld om het leven gekomen in een woning aan het Bijlmerplein in Amsterdam. Na zijn overlijden is zijn lichaam begraven in een maïsveld in het Belgische Meer, net over de grens. Twee personen zijn inmiddels veroordeeld voor het begraven van zijn lichaam. Vijf andere verdachten van betrokkenheid bij zijn dood zaten al vast in afwachting van hun rechtszaak, de voorlopige hechtenis van een zesde persoon is geschorst. Hugo R. is de negende verdachte die in deze zaak is aangehouden. Naar verwachting wordt hij binnenkort vanuit Guyana uitgeleverd aan Nederland.",
+    "scraped_at": "2026-12-31T10:18:51.219437Z",
+    "id": "e10dbbe75114d29c8a541734a14f4f83ea5a8d7b15e9c0c8462932e3c3a290c5",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/30/06-voortvluchtige-verdachte-hugo-r.-aangehouden-in-guyana.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Maandag 7 december vroeg de politie opnieuw aandacht voor de zoektocht naar de nog voortvluchtige verdachte in het onderzoek naar de dood van Sherwin Peterhof. Onder meer in Opsporing Verzocht werd het publiek gevraagd uit te kijken naar Hugo R. Hij was na de dood van Sherwin naar Frans-Guyana gevlucht. Naar aanleiding van diverse tips kreeg de politie zicht op zijn mogelijke verblijfplaats. Na intensieve internationale samenwerking kon hij uiteindelijk op dinsdag 29 december in Guyana worden aangehouden. De Nederlandse Nationale politie wil iedereen bedanken voor de informatie en werkzaamheden die hebben geleid tot de aanhouding van Hugo R. Het tipgeld zal worden uitgekeerd aan de rechthebbende. De 41-jarige Sherwin is door geweld om het leven gekomen in een woning aan het Bijlmerplein in Amsterdam. Na zijn overlijden is zijn lichaam begraven in een maïsveld in het Belgische Meer, net over de grens. Twee personen zijn inmiddels veroordeeld voor het begraven van zijn lichaam. Vijf andere verdachten van betrokkenheid bij zijn dood zaten al vast in afwachting van hun rechtszaak, de voorlopige hechtenis van een zesde persoon is geschorst. Hugo R. is de negende verdachte die in deze zaak is aangehouden. Naar verwachting wordt hij binnenkort vanuit Guyana uitgeleverd aan Nederland.",
+    "locations": [
+      "Nederland"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Amsterdam",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615609480185,
+    "sector_info": {
+      "sector_code": "56.3",
+      "sector_name": "Beverage serving activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Sherwin Peterhof",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Hugo R.",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Sherwin",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Frans-Guyana",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Hugo R.",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "56.3"
+    ]
+  },
+  "8b1c0ee4ff4c9aa0b1cf4029f7126859": {
+    "feed": "Politie.nl",
+    "title": "Samenscholing jongeren in het park Rekerhout: 1 aanhouding en 62 waarschuwingen",
+    "url": "https://www.politie.nl/nieuws/2026/december/30/04-rekerhout-haarlem.html",
+    "published": "Wed, 30 Dec 2026 16:39:00 GMT",
+    "summary": "Op 29 december zagen we op social media dat een grote groep jongeren van plan was bijeen te komen in het park Rekerhout. Online werd aangemoedigd om zwaar vuurwerk te gaan afsteken. Door eerdere overlast in het park en de online chats hebben wij hierop samen met de gemeente ingezet om mogelijke vernielingen te voorkomen.\r\n\r\nTijdens de vuurwerkcontrole waren zowel agenten als handhaving aanwezig. Ook is er een drone ingezet. Bij de controle bleek inderdaad dat deze jongeren jerrycans en vuurwerk bij zich hadden. Tijdens de actie is van 62 personen hun identiteit bij de controle vastgesteld.",
+    "full_text": "Waarschuwingsbrieven Op basis van dit alles heeft de Burgemeester van Alkmaar besloten aan alle 62 jongeren een waarschuwingsbrief voor een last onder dwangsom (LOD) uit te reiken en aan een persoon een LOD op te leggen. Ook worden gesprekken gehouden met de ouders van minderjarigen in de groep. Eén persoon is aangehouden (20 jaar, Dijk en Waard) die een jerrycan bij zich had. Het vuurwerk en de jerrycans worden vernietigd. Deze maatregelen worden ingezet om herhaling van overlast te voorkomen en duidelijk te maken dat overtredingen consequenties hebben. We monitoren in de aanloop naar en tijdens de jaarwisseling op social media, om onder andere dit soort incidenten te voorkomen. Wet veilige jaarwisseling Sinds 1 augustus 2026 is de Wet veilige jaarwisseling van kracht. Deze wet introduceert een landelijk vuurwerkverbod voor consumenten. Het is consumenten verboden om vuurwerk uit de categorieën F2 en F3 te kopen, te bezitten en af te steken. Daarnaast mogen particulieren in Nederland geen pyrotechnische artikelen (onder andere bepaalde rookbommen, rookfakkels en signaalfakkels) uit categorie P1 kopen, bezitten of afsteken. Alleen vuurwerk uit categorie F1, zoals sterretjes en knalerwten, blijft toegestaan. Het doel van het vuurwerkverbod is het terugdringen van het aantal gewonden, schadegevallen en incidenten rond de jaarwisseling. Naast consumentenvuurwerk bestaat er ook professioneel vuurwerk uit categorie F4. Dit vuurwerk is uitsluitend bestemd voor personen met gespecialiseerde kennis en is niet bedoeld voor consumenten. Het gaat om vuurwerk met een hoog gevarenrisico, dat bij ondeskundig gebruik of onjuiste opslag kan leiden tot zeer ernstig letsel en grote schade. Het aantreffen van dergelijk vuurwerk in een garagebox of woning brengt dan ook grote risico's met zich mee voor de directe omgeving. Wie bel ik voor het melden van vuurwerkoverlast? Is er sprake van vuurwerkoverlast en is er geen zicht op de veroorzakers? Meld de overlast bij de gemeente. Is de vuurwerkoverlast nu aan de gang én is er zicht op de dader(s)? Bel dan de politie via telefoonnummer 0900-8844. Illegale handel en opslag van verboden vuurwerk levert levensgevaarlijke situaties op. Heb je hierover informatie: meld dit bij de politie via 0900-8844 of anoniem via M. 0800 7000 of via Meldmisdaadanoniem.nl. Wie bel ik voor het melden van vuurwerkoverlast? Is er sprake van vuurwerkoverlast en is er geen zicht op de veroorzakers? Meld de overlast bij de gemeente. Is de vuurwerkoverlast nu aan de gang én is er zicht op de dader(s)? Bel dan de politie via telefoonnummer 0900-8844. Illegale handel en opslag van verboden vuurwerk levert levensgevaarlijke situaties op. Heb je hierover informatie: meld dit bij de politie via 0900-8844 of anoniem via M. 0800 7000 of via Meldmisdaadanoniem.nl.",
+    "scraped_at": "2026-12-31T10:18:51.219935Z",
+    "id": "b206404ac7b79da30bee72c9f7a2d6d5df2a08ae08671601ae558d2bf31b90d5",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/30/04-rekerhout-haarlem.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Waarschuwingsbrieven Op basis van dit alles heeft de Burgemeester van Alkmaar besloten aan alle 62 jongeren een waarschuwingsbrief voor een last onder dwangsom (LOD) uit te reiken en aan een persoon een LOD op te leggen. Ook worden gesprekken gehouden met de ouders van minderjarigen in de groep. Eén persoon is aangehouden (20 jaar, Dijk en Waard) die een jerrycan bij zich had. Het vuurwerk en de jerrycans worden vernietigd. Deze maatregelen worden ingezet om herhaling van overlast te voorkomen en duidelijk te maken dat overtredingen consequenties hebben. We monitoren in de aanloop naar en tijdens de jaarwisseling op social media, om onder andere dit soort incidenten te voorkomen. Wet veilige jaarwisseling Sinds 1 augustus 2026 is de Wet veilige jaarwisseling van kracht. Deze wet introduceert een landelijk vuurwerkverbod voor consumenten. Het is consumenten verboden om vuurwerk uit de categorieën F2 en F3 te kopen, te bezitten en af te steken. Daarnaast mogen particulieren in Nederland geen pyrotechnische artikelen (onder andere bepaalde rookbommen, rookfakkels en signaalfakkels) uit categorie P1 kopen, bezitten of afsteken. Alleen vuurwerk uit categorie F1, zoals sterretjes en knalerwten, blijft toegestaan. Het doel van het vuurwerkverbod is het terugdringen van het aantal gewonden, schadegevallen en incidenten rond de jaarwisseling. Naast consumentenvuurwerk bestaat er ook professioneel vuurwerk uit categorie F4. Dit vuurwerk is uitsluitend bestemd voor personen met gespecialiseerde kennis en is niet bedoeld voor consumenten. Het gaat om vuurwerk met een hoog gevarenrisico, dat bij ondeskundig gebruik of onjuiste opslag kan leiden tot zeer ernstig letsel en grote schade. Het aantreffen van dergelijk vuurwerk in een garagebox of woning brengt dan ook grote risico's met zich mee voor de directe omgeving. Wie bel ik voor het melden van vuurwerkoverlast? Is er sprake van vuurwerkoverlast en is er geen zicht op de veroorzakers? Meld de overlast bij de gemeente. Is de vuurwerkoverlast nu aan de gang én is er zicht op de dader(s)? Bel dan de politie via telefoonnummer 0900-8844. Illegale handel en opslag van verboden vuurwerk levert levensgevaarlijke situaties op. Heb je hierover informatie: meld dit bij de politie via 0900-8844 of anoniem via M. 0800 7000 of via Meldmisdaadanoniem.nl. Wie bel ik voor het melden van vuurwerkoverlast? Is er sprake van vuurwerkoverlast en is er geen zicht op de veroorzakers? Meld de overlast bij de gemeente. Is de vuurwerkoverlast nu aan de gang én is er zicht op de dader(s)? Bel dan de politie via telefoonnummer 0900-8844. Illegale handel en opslag van verboden vuurwerk levert levensgevaarlijke situaties op. Heb je hierover informatie: meld dit bij de politie via 0900-8844 of anoniem via M. 0800 7000 of via Meldmisdaadanoniem.nl.",
+    "locations": [
+      "Dijk",
+      "Waard",
+      "Nederland"
+    ],
+    "country": "BE",
+    "country_score": 0.6666666666666666,
+    "country_evidence": [
+      [
+        "Dijk",
+        "BE"
+      ],
+      [
+        "Waard",
+        "BE"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615609480185,
+    "sector_info": {
+      "sector_code": "45",
+      "sector_name": "Wholesale and retail trade and repair of motor vehicles"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "LOD",
+        "sector_code": "45",
+        "sector_name": "Wholesale and retail trade and repair of motor vehicles",
+        "is_victim": true
+      },
+      {
+        "company_name": "LOD",
+        "sector_code": "45",
+        "sector_name": "Wholesale and retail trade and repair of motor vehicles",
+        "is_victim": true
+      },
+      {
+        "company_name": "categorie F4",
+        "sector_code": "45",
+        "sector_name": "Wholesale and retail trade and repair of motor vehicles",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "45"
+    ]
+  },
+  "28ed13eb0c62cb5fed8ec0eb3a25046b": {
+    "feed": "Politie.nl",
+    "title": "52 kilo illegaal vuurwerk en €3.000 contant geld in beslag genomen in Alkmaar",
+    "url": "https://www.politie.nl/nieuws/2026/december/30/52-kilo-illegaal-vuurwerk-en-euro3.000-contant-geld-in-beslag-genomen-in-alkmaar.html",
+    "published": "Wed, 30 Dec 2026 16:05:00 GMT",
+    "summary": "In een lopend politieonderzoek zijn op dinsdag 29 december in Alkmaar 52 kilo illegaal vuurwerk en 3.000 euro contant geld aangetroffen. De politie heeft een 49-jarige man uit de gemeente Bergen aangehouden op verdenking van betrokkenheid bij de zaak. Zijn precieze rol wordt nog onderzocht.",
+    "full_text": "Inhoud van de vondst Agenten troffen de verdachte in Alkmaar aan met 9 kilo illegaal vuurwerk in zijn auto. Bij een daaropvolgend onderzoek in de woning van de man werd nog eens 43 kilo illegaal vuurwerk aangetroffen. Het ging om zwaar knalvuurwerk uit de categorie F4. Een gespecialiseerd bedrijf is ingeschakeld om het vuurwerk af te voeren. Naast het illegale vuurwerk trof de politie ook 3.000 euro aan contant geld aan. Dit geld had de man op zak en is eveneens in beslag genomen voor verder onderzoek. Risico's van het opslaan van vuurwerk Het opslaan van illegaal vuurwerk in huis, een schuur, garage of voertuig brengt grote risico's met zich mee. Wat misschien onschuldig lijkt, kan in korte tijd uitgroeien tot een levensgevaarlijke situatie. Illegaal vuurwerk kan bij brand, verhitting, stoten of beschadiging onverwacht tot ontploffing komen. De gevolgen kunnen enorm zijn: ernstig letsel, blijvende gehoorschade, brand, grote materiële schade en zelfs levensgevaar voor bewoners, omwonenden en hulpverleners. Realiseer je dat je met het opslaan van illegaal vuurwerk niet alleen jezelf, maar ook je gezin, buren en omgeving in gevaar brengt. Wet veilige jaarwisseling Sinds 1 augustus 2026 is de Wet veilige jaarwisseling van kracht. Deze wet introduceert een landelijk vuurwerkverbod voor consumenten. Het is consumenten verboden om vuurwerk uit de categorieën F2 en F3 te kopen, te bezitten en af te steken. Daarnaast mogen particulieren in Nederland geen pyrotechnische artikelen (onder andere bepaalde rookbommen, rookfakkels en signaalfakkels) uit categorie P1 kopen, bezitten of afsteken. Alleen vuurwerk uit categorie F1, zoals sterretjes en knalerwten, blijft toegestaan. Het doel van het vuurwerkverbod is het terugdringen van het aantal gewonden, schadegevallen en incidenten rond de jaarwisseling. Naast consumentenvuurwerk bestaat er ook professioneel vuurwerk uit categorie F4. Dit vuurwerk is uitsluitend bestemd voor personen met gespecialiseerde kennis en is niet bedoeld voor consumenten. Het gaat om vuurwerk met een hoog gevarenrisico, dat bij ondeskundig gebruik of onjuiste opslag kan leiden tot zeer ernstig letsel en grote schade. Het aantreffen van dergelijk vuurwerk in een garagebox of woning brengt dan ook grote risico's met zich mee voor de directe omgeving. Handel in verboden zwaar vuurwerk De handel in zwaar vuurwerk is een vorm van georganiseerde criminaliteit. Zwaar vuurwerk is levensgevaarlijk. Het bevat veel en zeer krachtig flitspoeder. Het zijn dan ook geen gewone knallers, maar explosieven. Zwaar vuurwerk is gevaarlijk en kan leiden tot ernstig letsel en soms zelfs tot dodelijke slachtoffers. Explosies met dit soort explosieven vinden plaats in het criminele milieu, maar ook bij andere conflicten. Meld handel en opslag van verboden zwaar vuurwerk De politie zet in op meldingen over het transport, de handel, opslag en het gebruik van illegaal vuurwerk, maar ook op meldingen van misbruik van vuurwerk. Melden heeft altijd zin. Illegale handel en opslag van vuurwerk kunnen levensgevaarlijke situaties opleveren. Heb je hierover informatie? Meld dit dan bij de politie via 0900-8844 of anoniem via Meld Misdaad Anoniem op 0800-7000 of via www.meldmisdaadanoniem.nl . Bij een acute gevaarlijke situatie bel je 112.",
+    "scraped_at": "2026-12-31T10:18:51.220320Z",
+    "id": "6e8723214a0038040dffd3cc2f057ae42b7734f61fbbdad93a5efc912efc7aa3",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/30/52-kilo-illegaal-vuurwerk-en-euro3.000-contant-geld-in-beslag-genomen-in-alkmaar.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Inhoud van de vondst Agenten troffen de verdachte in Alkmaar aan met 9 kilo illegaal vuurwerk in zijn auto. Bij een daaropvolgend onderzoek in de woning van de man werd nog eens 43 kilo illegaal vuurwerk aangetroffen. Het ging om zwaar knalvuurwerk uit de categorie F4. Een gespecialiseerd bedrijf is ingeschakeld om het vuurwerk af te voeren. Naast het illegale vuurwerk trof de politie ook 3.000 euro aan contant geld aan. Dit geld had de man op zak en is eveneens in beslag genomen voor verder onderzoek. Risico's van het opslaan van vuurwerk Het opslaan van illegaal vuurwerk in huis, een schuur, garage of voertuig brengt grote risico's met zich mee. Wat misschien onschuldig lijkt, kan in korte tijd uitgroeien tot een levensgevaarlijke situatie. Illegaal vuurwerk kan bij brand, verhitting, stoten of beschadiging onverwacht tot ontploffing komen. De gevolgen kunnen enorm zijn: ernstig letsel, blijvende gehoorschade, brand, grote materiële schade en zelfs levensgevaar voor bewoners, omwonenden en hulpverleners. Realiseer je dat je met het opslaan van illegaal vuurwerk niet alleen jezelf, maar ook je gezin, buren en omgeving in gevaar brengt. Wet veilige jaarwisseling Sinds 1 augustus 2026 is de Wet veilige jaarwisseling van kracht. Deze wet introduceert een landelijk vuurwerkverbod voor consumenten. Het is consumenten verboden om vuurwerk uit de categorieën F2 en F3 te kopen, te bezitten en af te steken. Daarnaast mogen particulieren in Nederland geen pyrotechnische artikelen (onder andere bepaalde rookbommen, rookfakkels en signaalfakkels) uit categorie P1 kopen, bezitten of afsteken. Alleen vuurwerk uit categorie F1, zoals sterretjes en knalerwten, blijft toegestaan. Het doel van het vuurwerkverbod is het terugdringen van het aantal gewonden, schadegevallen en incidenten rond de jaarwisseling. Naast consumentenvuurwerk bestaat er ook professioneel vuurwerk uit categorie F4. Dit vuurwerk is uitsluitend bestemd voor personen met gespecialiseerde kennis en is niet bedoeld voor consumenten. Het gaat om vuurwerk met een hoog gevarenrisico, dat bij ondeskundig gebruik of onjuiste opslag kan leiden tot zeer ernstig letsel en grote schade. Het aantreffen van dergelijk vuurwerk in een garagebox of woning brengt dan ook grote risico's met zich mee voor de directe omgeving. Handel in verboden zwaar vuurwerk De handel in zwaar vuurwerk is een vorm van georganiseerde criminaliteit. Zwaar vuurwerk is levensgevaarlijk. Het bevat veel en zeer krachtig flitspoeder. Het zijn dan ook geen gewone knallers, maar explosieven. Zwaar vuurwerk is gevaarlijk en kan leiden tot ernstig letsel en soms zelfs tot dodelijke slachtoffers. Explosies met dit soort explosieven vinden plaats in het criminele milieu, maar ook bij andere conflicten. Meld handel en opslag van verboden zwaar vuurwerk De politie zet in op meldingen over het transport, de handel, opslag en het gebruik van illegaal vuurwerk, maar ook op meldingen van misbruik van vuurwerk. Melden heeft altijd zin. Illegale handel en opslag van vuurwerk kunnen levensgevaarlijke situaties opleveren. Heb je hierover informatie? Meld dit dan bij de politie via 0900-8844 of anoniem via Meld Misdaad Anoniem op 0800-7000 of via www.meldmisdaadanoniem.nl . Bij een acute gevaarlijke situatie bel je 112.",
+    "locations": [
+      "Alkmaar"
+    ],
+    "country": "NL",
+    "country_score": 0.6666666666666666,
+    "country_evidence": [
+      [
+        "Alkmaar",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Melden",
+        "BE"
+      ]
+    ],
+    "crime_prob": 0.6300548038123391,
+    "sme_probability": 0.7071354846741384,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "categorie F4",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "euro aan contant",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "categorie F4",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Zwaar",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Zwaar",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Meld Misdaad Anoniem",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "62"
+    ]
+  },
+  "c98f377e6a1806745b6b0bf129e118d4": {
+    "feed": "RTV Noord",
+    "title": "Motoragent crasht bij grensovergang Bellingwolde (update)",
+    "url": "https://www.rtvnoord.nl/112/1463433/motoragent-crasht-bij-grensovergang-bellingwolde-update",
+    "published": "Wed, 30 Dec 2026 21:45:41 GMT",
+    "summary": "Een motoragent is woensdagavond gecrasht bij de grensovergang tussen Bellingwolde en het Duitse Wymeer. Daarbij is één persoon gewond geraakt.",
+    "full_text": "Een motoragent is woensdagavond gecrasht bij de grensovergang tussen Bellingwolde en het Duitse Wymeer. Daarbij is één persoon gewond geraakt. Het ongeluk gebeurde op een donker zandpad. De politiemotor belandde bij het ongeluk bijna in het water. Volgens een politiewoordvoerder was er geen sprake van een achtervolging tijdens een vuurwerkcontrole. Op het zandpad is de motoragent vermoedelijk weggegleden, aldus de woordvoerder. Er waren geen andere personen of voertuigen betrokken bij het ongeval. Dit artikel is aangevuld met informatie van de politie.",
+    "scraped_at": "2026-12-31T10:19:48.310082Z",
+    "id": "927e7c52fc6e1470ed0bd80f304089d43e3c3741864e586569fb38f0bb38953d",
+    "canonical_url": "https://www.rtvnoord.nl/112/1463433/motoragent-crasht-bij-grensovergang-bellingwolde-update",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een motoragent is woensdagavond gecrasht bij de grensovergang tussen Bellingwolde en het Duitse Wymeer. Daarbij is één persoon gewond geraakt. Het ongeluk gebeurde op een donker zandpad. De politiemotor belandde bij het ongeluk bijna in het water. Volgens een politiewoordvoerder was er geen sprake van een achtervolging tijdens een vuurwerkcontrole. Op het zandpad is de motoragent vermoedelijk weggegleden, aldus de woordvoerder. Er waren geen andere personen of voertuigen betrokken bij het ongeval. Dit artikel is aangevuld met informatie van de politie.",
+    "locations": [
+      "Bellingwolde"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Bellingwolde",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": []
+  },
+  "1c9bb1d94c574d21f5d45a85350cb14b": {
+    "feed": "RTV Noord",
+    "title": "Gewonde automobilist bij Bad Nieuweschans vluchtte voor vuurwerkcontrole",
+    "url": "https://www.rtvnoord.nl/112/1463282/gewonde-automobilist-bij-bad-nieuweschans-vluchtte-voor-vuurwerkcontrole",
+    "published": "Wed, 30 Dec 2026 10:46:08 GMT",
+    "summary": "De automobilist die dinsdagavond in Bad Nieuweschans op de vlucht sloeg en daarna gewond raakte, deed dat naar aanleiding van een vuurwerkcontrole. Dat maakt de Duitse politie bekend. Het gaat om een 34-jarige man uit Heerenveen.",
+    "full_text": "De automobilist die dinsdagavond in Bad Nieuweschans op de vlucht sloeg en daarna gewond raakte, deed dat naar aanleiding van een vuurwerkcontrole. Dat maakt de Duitse politie bekend. Het gaat om een 34-jarige man uit Heerenveen. Op de Europaweg in Bad Nieuweschans hield de politie een controle op verboden vuurwerk. Rond 18.00 uur probeerde de politie met een stopteken de bestuurder van een Renault aan te houden. De man uit Heerenveen remde aanvankelijk, maar keerde vervolgens om en reed met hoge snelheid terug naar Duitsland. De politie zette de achtervolging in, maar zegt dat ze de achtervolging moest staken vanwege de veiligheid. Bij de Kanalpolder, ten noorden van Bunde, vloog de automobilist in een bocht van de weg. Hij raakte licht gewond en werd met een ambulance naar het ziekenhuis gebracht. De auto raakte zo zwaar beschadigd dat die moest worden afgesleept. In de auto werden verschillende vuurwerkartikelen gevonden.",
+    "scraped_at": "2026-12-31T10:19:55.728389Z",
+    "id": "af3bfcfdfe0d6e1bbf0d9b96ef1ed7cc292e4b198a3417fd58f7c4f59aac099f",
+    "canonical_url": "https://www.rtvnoord.nl/112/1463282/gewonde-automobilist-bij-bad-nieuweschans-vluchtte-voor-vuurwerkcontrole",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De automobilist die dinsdagavond in Bad Nieuweschans op de vlucht sloeg en daarna gewond raakte, deed dat naar aanleiding van een vuurwerkcontrole. Dat maakt de Duitse politie bekend. Het gaat om een 34-jarige man uit Heerenveen. Op de Europaweg in Bad Nieuweschans hield de politie een controle op verboden vuurwerk. Rond 18.00 uur probeerde de politie met een stopteken de bestuurder van een Renault aan te houden. De man uit Heerenveen remde aanvankelijk, maar keerde vervolgens om en reed met hoge snelheid terug naar Duitsland. De politie zette de achtervolging in, maar zegt dat ze de achtervolging moest staken vanwege de veiligheid. Bij de Kanalpolder, ten noorden van Bunde, vloog de automobilist in een bocht van de weg. Hij raakte licht gewond en werd met een ambulance naar het ziekenhuis gebracht. De auto raakte zo zwaar beschadigd dat die moest worden afgesleept. In de auto werden verschillende vuurwerkartikelen gevonden.",
+    "locations": [
+      "Bunde"
+    ],
+    "country": "DE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Duitsland",
+        "DE"
+      ],
+      [
+        "Bunde",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "86",
+      "sector_name": "Human health activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Bad Nieuweschans",
+        "sector_code": "86",
+        "sector_name": "Human health activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Bad Nieuweschans",
+        "sector_code": "86",
+        "sector_name": "Human health activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "86"
+    ]
+  },
+  "311bc664ddddd641d4c52d01dafbe667": {
+    "feed": "L1 Nieuws",
+    "title": "Douane neemt vrachtwagen vol namaakkleding in beslag bij controle in Brunssum",
+    "url": "https://www.l1.nl/misdaad/3295570/douane-neemt-vrachtwagen-vol-namaakkleding-in-beslag-bij-controle-in-brunssum",
+    "published": "Wed, 30 Dec 2026 19:08:04 GMT",
+    "summary": "Bij een controle in Brunssum is een grote hoeveelheid namaakkleding ontdekt. De kleding is in beslag genomen en afgevoerd.",
+    "full_text": "Bij een controle in Brunssum is een grote hoeveelheid namaakkleding ontdekt. De kleding is in beslag genomen en afgevoerd. De controle vond plaats op dinsdag 22 december maar is nu pas bekendgemaakt. De politie trof verschillende kledingstukken aan die vermoedelijk namaak waren. De Douane kwam ter plaatse en bevestigde dat het daadwerkelijk om nepkleding ging. De partij is vervolgens met een vrachtwagen afgevoerd. Namaakkleding is verboden omdat daarmee merkrechten worden geschonden. Bovendien gaat achter de handel in namaakproducten volgens de politie vaak andere illegale handel schuil. De aangetroffen goederen zijn nader beoordeeld door de betrokken instantie.",
+    "scraped_at": "2026-12-31T10:18:55.696634Z",
+    "id": "e8bc070e5374bde7a6fd9161a154d6875608c45f619ca36744de1a99a0d133dc",
+    "canonical_url": "https://www.l1.nl/misdaad/3295570/douane-neemt-vrachtwagen-vol-namaakkleding-in-beslag-bij-controle-in-brunssum",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Bij een controle in Brunssum is een grote hoeveelheid namaakkleding ontdekt. De kleding is in beslag genomen en afgevoerd. De controle vond plaats op dinsdag 22 december maar is nu pas bekendgemaakt. De politie trof verschillende kledingstukken aan die vermoedelijk namaak waren. De Douane kwam ter plaatse en bevestigde dat het daadwerkelijk om nepkleding ging. De partij is vervolgens met een vrachtwagen afgevoerd. Namaakkleding is verboden omdat daarmee merkrechten worden geschonden. Bovendien gaat achter de handel in namaakproducten volgens de politie vaak andere illegale handel schuil. De aangetroffen goederen zijn nader beoordeeld door de betrokken instantie.",
+    "locations": [
+      "Brunssum"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Brunssum",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "49-53",
+      "sector_name": "Transportation and storage"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "49-53"
+    ]
+  },
+  "d561efbcc9c3d61c3f9c2b41489337ce": {
+    "feed": "L1 Nieuws",
+    "title": "Oplichterij veroorzaakt onrust bij restaurants: 'Gasten twijfelen of ze wel reserveren'",
+    "url": "https://www.l1.nl/misdaad/3295473/oplichterij-veroorzaakt-onrust-bij-restaurants-gasten-twijfelen-of-ze-wel-reserveren",
+    "published": "Wed, 30 Dec 2026 17:13:09 GMT",
+    "summary": "De nepberichten die uit naam van enkele Limburgse restaurants worden verstuurd waarin mensen wordt gevraagd om een aanbetaling te doen, zijn volgens John Paulus van Koninklijke Horeca Nederland het gevolg van een hack bij enkele landelijke reserveringssystemen.",
+    "full_text": "De nepberichten die uit naam van enkele Limburgse restaurants worden verstuurd waarin mensen wordt gevraagd om een aanbetaling te doen, zijn volgens John Paulus van Koninklijke Horeca Nederland het gevolg van een hack bij enkele landelijke reserveringssystemen. Waar het lek precies zit, is nog niet duidelijk. Dinsdagavond waarschuwden enkele Limburgse restaurants hun gasten voor deze vorm van fraude. In nepberichten over hun reservering vragen oplichters via betaallinks om geld. De berichten, verstuurd via WhatsApp of e-mail, lijken geloofwaardig omdat ze de datum en het tijdstip van de reservering vermelden. Gasten krijgen vervolgens een betaallink en de waarschuwing dat hun reservering vervalt als ze niet op tijd betalen. Volgens Paulus klinkt het allemaal heel plausibel: \"Zeker nu in deze drukke tijden, dat je denkt: oké, dan moet ik dat maar even snel regelen.\" Onrust bij gasten Restaurants vragen de laatste jaren steeds vaker om een aanbetaling om op die manier te voorkomen dat mensen wel reserveren, maar vervolgens niet komen opdagen. Oplichters spelen daar volgens Paulus nu op slinkse wijze op in. De restauranthouder wordt niet rechtstreeks financieel getroffen wanneer een gast op de link klikt: het geld gaat rechtstreeks naar de criminelen. Toch ondervindt het restaurant wel degelijk gevolgen. \"Het zorgt ook voor onrust bij gasten, die wellicht twijfelen of ze wel een reservering willen plaatsen.\" Of mensen nu daadwerkelijk minder vaak uit eten gaan, is volgens Paulus moeilijk te zeggen. \"Maar het helpt niet. Laten we dat vooropstellen.\" 'Niet zomaar klikken' Koninklijke Horeca Nederland roept restaurants die met reserveringssystemen werken op om hun gasten goed te informeren. Wie een onverwacht verzoek om een aanbetaling krijgt, moet niet zomaar op de link klikken. \"Neem altijd rechtstreeks contact op met het restaurant, om te checken of dit wel klopt.\" Volgens hem is het niet gebruikelijk dat een restaurant via WhatsApp een aanbetaling vraagt. Dat gebeurt doorgaans via de website of een rechtstreeks betaalsysteem. Aangifte doen bij de politie Een woordvoerster van de Consumentenbond adviseert slachtoffers daarnaast om niet alleen het restaurant te informeren, maar ook aangifte te doen bij de politie. Kunnen getroffen gasten hun geld terugkrijgen? \"Nee, dat geld krijg je niet terug. Dit is gewoon diefstal. Je zult achter de crimineel aan moeten gaan om het geld terug te krijgen.\" Ook over de reserveringssystemen is de woordvoerster zeer kritisch: \"Eigenlijk zou ik tegen alle restaurants en hotels zeggen: regel je reservering zelf. We zien steeds vaker dat ze met zo'n systeem werken, en dat wordt nou eenmaal makkelijker gehackt.\" Stijgend aantal datalekken De hack past volgens Paulus in een bredere ontwikkeling waarbij datalekken steeds vaker gebeuren. \"Uiteraard zullen die bedrijven achter de reserveringssites hun best doen om dit te voorkomen, maar dit staat natuurlijk wel een beetje buiten de invloed van de restaurantondernemer om.\" Zelf is hij ervan overtuigd dat er hard aan wordt gewerkt om deze problemen in de toekomst af te wenden.",
+    "scraped_at": "2026-12-31T10:18:58.362904Z",
+    "id": "e2a07cb39ef67871a14422e4024d341890c3161ddfcb45c3d5589dd9a0d7eb58",
+    "canonical_url": "https://www.l1.nl/misdaad/3295473/oplichterij-veroorzaakt-onrust-bij-restaurants-gasten-twijfelen-of-ze-wel-reserveren",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De nepberichten die uit naam van enkele Limburgse restaurants worden verstuurd waarin mensen wordt gevraagd om een aanbetaling te doen, zijn volgens John Paulus van Koninklijke Horeca Nederland het gevolg van een hack bij enkele landelijke reserveringssystemen. Waar het lek precies zit, is nog niet duidelijk. Dinsdagavond waarschuwden enkele Limburgse restaurants hun gasten voor deze vorm van fraude. In nepberichten over hun reservering vragen oplichters via betaallinks om geld. De berichten, verstuurd via WhatsApp of e-mail, lijken geloofwaardig omdat ze de datum en het tijdstip van de reservering vermelden. Gasten krijgen vervolgens een betaallink en de waarschuwing dat hun reservering vervalt als ze niet op tijd betalen. Volgens Paulus klinkt het allemaal heel plausibel: \"Zeker nu in deze drukke tijden, dat je denkt: oké, dan moet ik dat maar even snel regelen.\" Onrust bij gasten Restaurants vragen de laatste jaren steeds vaker om een aanbetaling om op die manier te voorkomen dat mensen wel reserveren, maar vervolgens niet komen opdagen. Oplichters spelen daar volgens Paulus nu op slinkse wijze op in. De restauranthouder wordt niet rechtstreeks financieel getroffen wanneer een gast op de link klikt: het geld gaat rechtstreeks naar de criminelen. Toch ondervindt het restaurant wel degelijk gevolgen. \"Het zorgt ook voor onrust bij gasten, die wellicht twijfelen of ze wel een reservering willen plaatsen.\" Of mensen nu daadwerkelijk minder vaak uit eten gaan, is volgens Paulus moeilijk te zeggen. \"Maar het helpt niet. Laten we dat vooropstellen.\" 'Niet zomaar klikken' Koninklijke Horeca Nederland roept restaurants die met reserveringssystemen werken op om hun gasten goed te informeren. Wie een onverwacht verzoek om een aanbetaling krijgt, moet niet zomaar op de link klikken. \"Neem altijd rechtstreeks contact op met het restaurant, om te checken of dit wel klopt.\" Volgens hem is het niet gebruikelijk dat een restaurant via WhatsApp een aanbetaling vraagt. Dat gebeurt doorgaans via de website of een rechtstreeks betaalsysteem. Aangifte doen bij de politie Een woordvoerster van de Consumentenbond adviseert slachtoffers daarnaast om niet alleen het restaurant te informeren, maar ook aangifte te doen bij de politie. Kunnen getroffen gasten hun geld terugkrijgen? \"Nee, dat geld krijg je niet terug. Dit is gewoon diefstal. Je zult achter de crimineel aan moeten gaan om het geld terug te krijgen.\" Ook over de reserveringssystemen is de woordvoerster zeer kritisch: \"Eigenlijk zou ik tegen alle restaurants en hotels zeggen: regel je reservering zelf. We zien steeds vaker dat ze met zo'n systeem werken, en dat wordt nou eenmaal makkelijker gehackt.\" Stijgend aantal datalekken De hack past volgens Paulus in een bredere ontwikkeling waarbij datalekken steeds vaker gebeuren. \"Uiteraard zullen die bedrijven achter de reserveringssites hun best doen om dit te voorkomen, maar dit staat natuurlijk wel een beetje buiten de invloed van de restaurantondernemer om.\" Zelf is hij ervan overtuigd dat er hard aan wordt gewerkt om deze problemen in de toekomst af te wenden.",
+    "locations": [
+      "Nederland"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Nederland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.7071354599865031,
+    "sme_probability": 0.7727525024508423,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "John Paulus",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Koninklijke Horeca Nederland",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Dinsdagavond",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Restaurants",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Koninklijke Horeca",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
   }
 }
