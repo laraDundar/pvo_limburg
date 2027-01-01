@@ -104929,5 +104929,163 @@
     "all_sectors_in_article": [
       "62"
     ]
+  },
+  "e32e391af327264d5c9322fd3722fb76": {
+    "feed": "L1 Nieuws",
+    "title": "Eenzijdig ongeval in Geleen: slachtoffer komt om het leven",
+    "url": "https://www.l1.nl/verkeer/3296150/eenzijdig-ongeval-in-geleen-slachtoffer-komt-om-het-leven",
+    "published": "Fri, 01 Jan 2027 10:10:15 GMT",
+    "summary": "De bestuurder van een auto is vrijdagmorgen om het leven gekomen bij een incident in Geleen.",
+    "full_text": "De bestuurder van een auto is vrijdagmorgen om het leven gekomen bij een incident in Geleen. De melding voor het eenzijdig ongeval kwam even voor 9:00 uur binnen. De auto werd gevonden bij een fietstunneltje onder de Westelijke Randweg, niet ver van het ziekenhuis. Brandweer, politie en ambulance rukten uit maar hulp mocht niet meer baten. De politie onderzoekt nog wat er precies is gebeurd.",
+    "scraped_at": "2027-01-01T10:48:23.659979Z",
+    "id": "b8a2418827d446307d8727edcd74bd21cd3a5b9da07696970ea28c3ca0d0c514",
+    "canonical_url": "https://www.l1.nl/verkeer/3296150/eenzijdig-ongeval-in-geleen-slachtoffer-komt-om-het-leven",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De bestuurder van een auto is vrijdagmorgen om het leven gekomen bij een incident in Geleen. De melding voor het eenzijdig ongeval kwam even voor 9:00 uur binnen. De auto werd gevonden bij een fietstunneltje onder de Westelijke Randweg, niet ver van het ziekenhuis. Brandweer, politie en ambulance rukten uit maar hulp mocht niet meer baten. De politie onderzoekt nog wat er precies is gebeurd.",
+    "locations": [
+      "Geleen"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Geleen",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "not_affected",
+      "sector_name": "Not affected by incident"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Westelijke Randweg",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected"
+    ]
+  },
+  "cf43be6257111b44ba1dfa0db8777245": {
+    "feed": "L1 Nieuws",
+    "title": "Gewonde naar ziekenhuis bij ongeval in pluimveeslachterij",
+    "url": "https://www.l1.nl/112/3295868/gewonde-naar-ziekenhuis-bij-ongeval-in-pluimveeslachterij",
+    "published": "Thu, 31 Dec 2026 12:53:17 GMT",
+    "summary": "Bij een ongeval in een pluimveeslachterij aan de Swillerweg in Hunsel is een persoon gewond geraakt.",
+    "full_text": "Bij een ongeval in een pluimveeslachterij aan de Swillerweg in Hunsel is een persoon gewond geraakt. De hulpdiensten kregen donderdagochtend rond 09:50 uur een melding van het ongeval. Verschillende politie-eenheden en een ambulance werden opgeroepen. Wat er precies is gebeurd, is nog onduidelijk. De Arbeidsinspectie doet verder onderzoek naar het incident maar is donderdag niet bereikbaar voor een reactie. Het bedrijf laat weten dat er niemand is overleden bij het ongeval maar wil niet reageren op verdere vragen.",
+    "scraped_at": "2027-01-01T10:48:34.466601Z",
+    "id": "7b07f2bf76dadf4098bde571cb226e767efe5e75c92aea4d4418abab59370ec3",
+    "canonical_url": "https://www.l1.nl/112/3295868/gewonde-naar-ziekenhuis-bij-ongeval-in-pluimveeslachterij",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Bij een ongeval in een pluimveeslachterij aan de Swillerweg in Hunsel is een persoon gewond geraakt. De hulpdiensten kregen donderdagochtend rond 09:50 uur een melding van het ongeval. Verschillende politie-eenheden en een ambulance werden opgeroepen. Wat er precies is gebeurd, is nog onduidelijk. De Arbeidsinspectie doet verder onderzoek naar het incident maar is donderdag niet bereikbaar voor een reactie. Het bedrijf laat weten dat er niemand is overleden bij het ongeval maar wil niet reageren op verdere vragen.",
+    "locations": [
+      "Hunsel"
+    ],
+    "country": "BE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Hunsel",
+        "BE"
+      ]
+    ],
+    "crime_prob": 0.6300548038123391,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "8d029fb1613655f6e8ce7088c29691a5": {
+    "feed": "Politie.nl",
+    "title": "Politie neemt tientallen kilo’s harddrugs in beslag",
+    "url": "https://www.politie.nl/nieuws/2026/december/31/08-politie-neemt-tientallen-kilos-harddrugs-in-beslag.html",
+    "published": "Thu, 31 Dec 2026 16:34:00 GMT",
+    "summary": "De politie heeft woensdag 30 december een 35-jarige man uit Tilburg aangehouden op verdenking van overtreding van de Opiumwet. Bij een verkeerscontrole troffen agenten in zijn voertuig vuurwerk en ongeveer zes kilo amfetamine aan.",
+    "full_text": "De controle vond plaats in het kader van de Wegenverkeerswet. Naar aanleiding van de aangetroffen goederen werd de bestuurder als verdachte aangemerkt en aangehouden. Doorzoeking woning Gezien de hoeveelheid aangetroffen verdovende middelen en het vuurwerk heeft de politie besloten om ook de woning van de verdachte te doorzoeken. Deze doorzoeking vond plaats aan de Bosscheweg in Tilburg. In de woning troffen agenten een grote hoeveelheid verdovende middelen aan, bestaande uit verschillende soorten drugs. De eerste inschatting is dat het om tientallen kilo's gaat. De exacte hoeveelheden worden momenteel geïnventariseerd en verwerkt. Alle aangetroffen goederen zijn in beslag genomen. De 35-jarige verdachte zit vast en het onderzoek naar de zaak is in volle gang.",
+    "scraped_at": "2027-01-01T10:48:21.893008Z",
+    "id": "59a23bdef7f6d06117ca12ad25189e12803e597be02bd49390d4c58bde661c3b",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/31/08-politie-neemt-tientallen-kilos-harddrugs-in-beslag.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De controle vond plaats in het kader van de Wegenverkeerswet. Naar aanleiding van de aangetroffen goederen werd de bestuurder als verdachte aangemerkt en aangehouden. Doorzoeking woning Gezien de hoeveelheid aangetroffen verdovende middelen en het vuurwerk heeft de politie besloten om ook de woning van de verdachte te doorzoeken. Deze doorzoeking vond plaats aan de Bosscheweg in Tilburg. In de woning troffen agenten een grote hoeveelheid verdovende middelen aan, bestaande uit verschillende soorten drugs. De eerste inschatting is dat het om tientallen kilo's gaat. De exacte hoeveelheden worden momenteel geïnventariseerd en verwerkt. Alle aangetroffen goederen zijn in beslag genomen. De 35-jarige verdachte zit vast en het onderzoek naar de zaak is in volle gang.",
+    "locations": [
+      "Tilburg"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Tilburg",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6300548038123391,
+    "sme_probability": 0.6304617553614768,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Wegenverkeerswet",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Bosscheweg",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "9742d924ca20de55f41926f8458eaed5": {
+    "feed": "Politie.nl",
+    "title": "17-jarige jongen aangehouden na schietincident Vlissingen",
+    "url": "https://www.politie.nl/nieuws/2026/december/31/08-17-jarige-jongen-aangehouden-na-schietincident-vlissingen.html",
+    "published": "Thu, 31 Dec 2026 15:39:00 GMT",
+    "summary": "De politie heeft een 17-jarige jongen uit Vlissingen aangehouden in verband met een schietincident op kerstavond jl. in Vlissingen. De politie onderzoekt momenteel zijn mogelijke betrokkenheid en rol.",
+    "full_text": "In het kader van het onderzoek heeft de politie een huiszoeking gedaan in Vlissingen. Daarbij is een vuurwapen aangetroffen en in beslag genomen. Het onderzoek naar het schietincident en de mogelijke betrokkenheid van de verdachte is nog in volle gang.",
+    "scraped_at": "2027-01-01T10:48:21.893178Z",
+    "id": "adda1262f7432097b2b99e589511d2161daf7cdee4ed76154484d8561c665f34",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/31/08-17-jarige-jongen-aangehouden-na-schietincident-vlissingen.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "In het kader van het onderzoek heeft de politie een huiszoeking gedaan in Vlissingen. Daarbij is een vuurwapen aangetroffen en in beslag genomen. Het onderzoek naar het schietincident en de mogelijke betrokkenheid van de verdachte is nog in volle gang.",
+    "locations": [
+      "Vlissingen"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Vlissingen",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": []
   }
 }
